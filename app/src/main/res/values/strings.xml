@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reacción Vital</string>
+    <string name="brand_subtitle">Entrenamiento activo</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_test">Prueba</string>
+    <string name="nav_progress">Progreso</string>
+
+    <!-- ESP32 Status -->
+    <string name="esp_connected_full">ESP32 Conectado</string>
+    <string name="esp_disconnected_full">ESP32 Desconectado</string>
+    <string name="esp_connected_short">Conectado</string>
+    <string name="esp_disconnected_short">Desconectado</string>
+    <string name="esp_toggle_cd">Cambiar estado de conexión ESP32</string>
+
+    <!-- Inicio Screen -->
+    <string name="hero_badge">Sesión diaria</string>
+    <string name="hero_title">Entrena tu capacidad de reacción</string>
+    <string name="hero_subtitle">¡Bienvenido! Ejercita tus reflejos con tu dispositivo ESP32.</string>
+    <string name="cta_start_test">Iniciar prueba</string>
+    <string name="metric_reaction_time">Tiempo de reacción</string>
+    <string name="metric_last_measurement">Última medición</string>
+    <string name="metric_precision">Precisión</string>
+    <string name="metric_tests">Pruebas</string>
+    <string name="metric_improvement">Mejora</string>
+    <string name="recent_activity_title">Actividad reciente</string>
+    <string name="see_more">Ver más</string>
+    <string name="motivational_quote">“Cada ejercicio es una oportunidad para mantener tu mente ágil y activa.”</string>
+
+    <!-- Prueba Screen -->
+    <string name="test_title">Prueba de reacción</string>
+    <string name="test_subtitle">Simulación ESP32 de 20 segundos</string>
+    <string name="esp_module_ready">Módulo ESP32 listo</string>
+    <string name="esp_module_disconnected">Módulo ESP32 en espera</string>
+    <string name="esp_module_instruction">Presiona cada botón físico en cuanto se ilumine su luz LED.</string>
+    <string name="esp_module_offline_hint">Toca el indicador superior para reconectar el módulo o practica en modo manual.</string>
+    <string name="choose_difficulty">Elige el nivel de dificultad</string>
+    <string name="level_normal">Normal</string>
+    <string name="level_normal_badge">Recomendado</string>
+    <string name="level_normal_desc">Ritmo tranquilo e intervalos amplios.</string>
+    <string name="level_medium">Medio</string>
+    <string name="level_medium_desc">Velocidad equilibrada para entrenar.</string>
+    <string name="level_hard">Difícil</string>
+    <string name="level_hard_desc">Respuestas rápidas y mayor reto.</string>
+    <string name="cta_begin_test">Comenzar prueba</string>
+    <string name="remaining_label">Restante</string>
+    <string name="stimuli_progress">Progreso de estímulos</string>
+    <string name="hits_label">Aciertos</string>
+    <string name="errors_label">Errores</string>
+    <string name="press_when_lit">Presiona el botón cuando se ilumine</string>
+    <string name="cta_finish_test">Finalizar prueba</string>
+    <string name="test_completed_title">¡Prueba completada!</string>
+    <string name="test_completed_subtitle_great">Excelente concentración y ritmo constante.</string>
+    <string name="test_completed_subtitle_good">Buen ritmo de reacción. ¡Sigue practicando!</string>
+    <string name="avg_label">Promedio</string>
+    <string name="best_time_label">Mejor tiempo</string>
+    <string name="cta_repeat_test">Repetir prueba</string>
+    <string name="cta_view_progress">Ver mi progreso</string>
+
+    <!-- Progreso Screen -->
+    <string name="progress_title">Tu evolución</string>
+    <string name="progress_subtitle">Resumen de tu rendimiento y progreso</string>
+    <string name="period_week">Semana</string>
+    <string name="period_month">Mes</string>
+    <string name="performance_improvement">Mejora del rendimiento</string>
+    <string name="avg_ms_unit">ms promedio</string>
+    <string name="results_label">Resultados</string>
+    <string name="average_label">Promedio</string>
+    <string name="session_history_title">Historial de sesiones</string>
+</resources>

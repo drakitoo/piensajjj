@@ -1,0 +1,6 @@
+{
+  "name": "Reacción Vital",
+  "description": "Entrenamiento de capacidad de reacción y agilidad cognitiva con simulación de módulo ESP32, pruebas cronometradas y seguimiento de progreso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

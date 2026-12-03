@@ -1,0 +1,580 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reacción Vital — Prueba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script data-stitch-original-src="e56bfd4d63b897cf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#0F172A',
+        'electric-blue': '#2563EB',
+        'emerald-green': '#10B981',
+        'app-bg': '#F5F7FB',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EFF6FF',
+        'light-on-primary-container': '#1E3A8A',
+        'light-secondary': '#047857',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ECFDF5',
+        'light-on-secondary-container': '#065F46',
+        'light-tertiary': '#C2410C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFF7ED',
+        'light-on-tertiary-container': '#9A3412',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEF2F2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F5F7FB',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F5F7FB',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#93C5FD',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#34D399',
+        'dark-on-secondary': '#064E3B',
+        'dark-secondary-container': '#065F46',
+        'dark-on-secondary-container': '#D1FAE5',
+        'dark-tertiary': '#FB923C',
+        'dark-on-tertiary': '#431407',
+        'dark-tertiary-container': '#9A3412',
+        'dark-on-tertiary-container': '#FFEDD5',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#020617',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#020617',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#2563EB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'metric-xl': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'metric-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'metric-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    @keyframes pulseRing {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+    .pulse-ring {
+      animation: pulseRing 2s ease-in-out infinite;
+    }
+    @keyframes popIn {
+      0% { transform: scale(0.85); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .pop-in {
+      animation: popIn 240ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+  </style>
+</head>
+<body class="bg-app-bg text-deep-navy font-body antialiased min-h-screen">
+  <div class="max-w-md mx-auto min-h-screen flex flex-col relative pb-28">
+    <main class="px-5 pt-6 flex-1 flex flex-col gap-5">
+      <!-- Header -->
+      <header class="flex items-center justify-between gap-3">
+        <div>
+          <h1 class="font-headline text-headline-lg-mobile text-deep-navy">Prueba de reacción</h1>
+          <p class="font-body text-label-sm text-light-on-surface-variant">Simulación ESP32 de 20 segundos</p>
+        </div>
+        <button id="btn-esp-toggle" type="button" onclick="toggleEspConnection()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-pure-white shadow-sm text-label-sm text-deep-navy transition-all hover:bg-light-surface-container shrink-0" aria-label="Cambiar estado de conexión ESP32">
+          <span id="esp-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-green shrink-0"></span>
+          <span id="esp-text" class="whitespace-nowrap">ESP32 Conectado</span>
+        </button>
+      </header>
+
+      <!-- Setup View (Hidden during active test) -->
+      <div id="prueba-setup" class="flex flex-col gap-5">
+        <!-- ESP32 Vector Illustration Card -->
+        <section class="bg-pure-white rounded-xl p-5 shadow-sm flex items-center gap-4">
+          <div class="w-24 h-20 rounded-lg bg-light-surface-container flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 96 76" class="w-20 h-16" fill="none">
+              <rect x="8" y="10" width="80" height="56" rx="12" fill="#0F172A"></rect>
+              <rect x="16" y="18" width="22" height="14" rx="3" fill="#334155"></rect>
+              <circle cx="58" cy="28" r="8" fill="#10B981"></circle>
+              <circle cx="76" cy="28" r="8" fill="#2563EB"></circle>
+              <circle cx="58" cy="48" r="8" fill="#F59E0B"></circle>
+              <circle cx="76" cy="48" r="8" fill="#EF4444"></circle>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <span class="font-title text-title-md text-deep-navy block">Módulo ESP32 listo</span>
+            <p class="font-body text-label-sm text-light-on-surface-variant mt-1 text-balance">
+              Presiona cada botón físico en cuanto se ilumine su luz LED.
+            </p>
+          </div>
+        </section>
+
+        <!-- Difficulty Selection -->
+        <section class="flex flex-col gap-3" aria-label="Selección de dificultad">
+          <h2 class="font-title text-title-lg text-deep-navy">Elige el nivel de dificultad</h2>
+
+          <!-- Normal -->
+          <button type="button" data-component-id="card-level-normal" id="lvl-normal" onclick="selectLevel(&#39;normal&#39;)" class="w-full text-left bg-pure-white rounded-xl p-4 shadow-sm ring-2 ring-emerald-green transition-all flex items-center gap-4">
+            <div class="w-12 h-12 rounded-lg bg-light-secondary-container text-light-secondary flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-title text-title-md text-deep-navy">Normal</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Recomendado para comenzar</span>
+              </div>
+              <p class="font-body text-label-sm text-light-on-surface-variant mt-1">Ritmo tranquilo e intervalos amplios.</p>
+            </div>
+          </button>
+
+          <!-- Medio -->
+          <button type="button" data-component-id="card-level-medio" id="lvl-medio" onclick="selectLevel(&#39;medio&#39;)" class="w-full text-left bg-pure-white rounded-xl p-4 shadow-sm transition-all flex items-center gap-4">
+            <div class="w-12 h-12 rounded-lg bg-light-tertiary-container text-light-tertiary flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 14l4-4"></path>
+                <path d="M3.34 19a10 10 0 1 1 17.32 0"></path>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <span class="font-title text-title-md text-deep-navy block">Medio</span>
+              <p class="font-body text-label-sm text-light-on-surface-variant mt-1">Velocidad equilibrada para entrenar.</p>
+            </div>
+          </button>
+
+          <!-- Difícil -->
+          <button type="button" data-component-id="card-level-dificil" id="lvl-dificil" onclick="selectLevel(&#39;dificil&#39;)" class="w-full text-left bg-pure-white rounded-xl p-4 shadow-sm transition-all flex items-center gap-4">
+            <div class="w-12 h-12 rounded-lg bg-light-error-container text-light-error flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <span class="font-title text-title-md text-deep-navy block">Difícil</span>
+              <p class="font-body text-label-sm text-light-on-surface-variant mt-1">Respuestas rápidas y mayor reto.</p>
+            </div>
+          </button>
+        </section>
+
+        <!-- Start CTA -->
+        <button type="button" onclick="startTest()" class="w-full min-h-[60px] rounded-lg bg-electric-blue text-pure-white font-label text-label-lg shadow-md hover:bg-light-on-primary-container transition-all flex items-center justify-center gap-3 px-6">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+          <span>Comenzar prueba</span>
+        </button>
+      </div>
+
+      <!-- Active Session View -->
+      <div id="prueba-active" class="hidden flex-col gap-5">
+        <div class="bg-pure-white rounded-xl p-6 shadow-md flex flex-col items-center gap-4">
+          <span id="active-level-badge" class="px-3.5 py-1 rounded-full bg-light-primary-container text-electric-blue font-label text-label-sm">
+            Nivel Normal
+          </span>
+
+          <!-- Circular Countdown Timer -->
+          <div class="relative w-36 h-36 flex items-center justify-center">
+            <svg class="w-36 h-36 -rotate-90" viewBox="0 0 144 144">
+              <circle cx="72" cy="72" r="62" stroke="#E2E8F0" stroke-width="10" fill="none"></circle>
+              <circle id="timer-ring" cx="72" cy="72" r="62" stroke="#2563EB" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="389.56" stroke-dashoffset="0"></circle>
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+              <span id="timer-seconds" class="font-metric text-metric-xl-mobile text-deep-navy">20 s</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant">Restante</span>
+            </div>
+          </div>
+
+          <div class="text-center">
+            <span class="font-label text-label-sm text-light-on-surface-variant block">Tiempo de reacción</span>
+            <span id="live-reaction-ms" class="font-metric text-metric-xl-mobile text-electric-blue">--- ms</span>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="w-full">
+            <div class="flex justify-between text-label-sm font-label text-light-on-surface-variant mb-1.5">
+              <span>Progreso de estímulos</span>
+              <span id="live-progress-label">0 / 10</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+              <div id="live-progress-bar" class="h-full bg-emerald-green rounded-full transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hits & Errors -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-light-secondary-container rounded-xl p-4 flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm text-light-on-secondary-container block">Aciertos</span>
+              <span id="live-hits" class="font-metric text-metric-md text-light-secondary">0</span>
+            </div>
+            <svg class="w-6 h-6 text-light-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+
+          <div class="bg-light-error-container rounded-xl p-4 flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm text-light-on-error-container block">Errores</span>
+              <span id="live-errors" class="font-metric text-metric-md text-light-error">0</span>
+            </div>
+            <svg class="w-6 h-6 text-light-error" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Instruction & Interactive Luminous Button -->
+        <button type="button" onclick="registerManualTap()" class="w-full bg-light-primary-container rounded-xl p-4 flex items-center justify-center gap-3 text-electric-blue font-label text-label-md shadow-sm hover:bg-light-surface-container transition-all">
+          <span class="w-4 h-4 rounded-full bg-emerald-green pulse-ring shrink-0"></span>
+          <span>Presiona el botón cuando se ilumine</span>
+        </button>
+
+        <button type="button" onclick="finishTest()" class="w-full min-h-[56px] rounded-lg bg-deep-navy text-pure-white font-label text-label-lg shadow-sm hover:bg-light-on-primary-container transition-all">
+          Finalizar prueba
+        </button>
+      </div>
+
+      <!-- Results View -->
+      <div id="prueba-results" class="hidden flex-col gap-5 pop-in">
+        <div class="bg-pure-white rounded-xl p-6 shadow-md text-center flex flex-col items-center gap-4">
+          <div class="w-16 h-16 rounded-full bg-light-secondary-container text-light-secondary flex items-center justify-center">
+            <svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <div>
+            <h2 class="font-headline text-headline-md text-deep-navy">¡Prueba completada!</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">
+              Excelente concentración y ritmo constante.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 w-full text-left">
+            <div class="bg-light-surface-container rounded-lg p-4">
+              <span class="font-label text-label-sm text-light-on-surface-variant block">Promedio</span>
+              <span id="res-avg-ms" class="font-metric text-metric-md text-deep-navy">590 ms</span>
+            </div>
+            <div class="bg-light-surface-container rounded-lg p-4">
+              <span class="font-label text-label-sm text-light-on-surface-variant block">Mejor tiempo</span>
+              <span id="res-best-ms" class="font-metric text-metric-md text-electric-blue">510 ms</span>
+            </div>
+            <div class="bg-light-secondary-container rounded-lg p-4">
+              <span class="font-label text-label-sm text-light-on-secondary-container block">Aciertos</span>
+              <span id="res-hits" class="font-metric text-metric-md text-light-secondary">9</span>
+            </div>
+            <div class="bg-light-error-container rounded-lg p-4">
+              <span class="font-label text-label-sm text-light-on-error-container block">Errores</span>
+              <span id="res-errors" class="font-metric text-metric-md text-light-error">1</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <button type="button" onclick="resetTestSetup()" class="w-full min-h-[56px] rounded-lg bg-electric-blue text-pure-white font-label text-label-lg shadow-md">
+            Repetir prueba
+          </button>
+          <a href="../progreso/Progreso.html" class="w-full min-h-[56px] rounded-lg bg-pure-white text-deep-navy font-label text-label-lg shadow-sm flex items-center justify-center">
+            Ver mi progreso
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Floating Bottom Navigation -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 left-0 right-0 z-50 px-5 pb-4 pt-2 max-w-md mx-auto pointer-events-none">
+      <div class="pointer-events-auto bg-pure-white/95 backdrop-blur-md rounded-xl shadow-lg p-2 flex items-center justify-between gap-2">
+        <a href="../inicio/Inicio.html" class="flex-1 min-h-[56px] rounded-lg text-light-on-surface-variant hover:bg-light-surface-container flex flex-col items-center justify-center gap-1 transition-all">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          <span class="font-label text-label-sm">Inicio</span>
+        </a>
+
+        <a href="../prueba/Prueba.html" class="flex-1 min-h-[56px] rounded-lg bg-light-primary-container text-electric-blue flex flex-col items-center justify-center gap-1 transition-all">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+          <span class="font-label text-label-sm">Prueba</span>
+        </a>
+
+        <a href="../progreso/Progreso.html" class="flex-1 min-h-[56px] rounded-lg text-light-on-surface-variant hover:bg-light-surface-container flex flex-col items-center justify-center gap-1 transition-all">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="20" x2="18" y2="10"></line>
+            <line x1="12" y1="20" x2="12" y2="4"></line>
+            <line x1="6" y1="20" x2="6" y2="14"></line>
+          </svg>
+          <span class="font-label text-label-sm">Progreso</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    const DEFAULT_STATE = {
+      espConnected: true,
+      selectedLevel: 'normal',
+      lastReactionMs: 600,
+      accuracyPct: 92,
+      testsCount: 14,
+      improvementPct: 29.4,
+      history: []
+    };
+
+    let appState = loadState();
+    let testInterval = null;
+    let timeLeft = 20;
+    let stimuliCount = 0;
+    let hitsCount = 0;
+    let errorsCount = 0;
+    let reactionTimes = [];
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem('rv_state_v2');
+        if (raw) return Object.assign({}, DEFAULT_STATE, JSON.parse(raw));
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem('rv_state_v2', JSON.stringify(appState));
+      } catch (e) {}
+    }
+
+    function toggleEspConnection() {
+      appState.espConnected = !appState.espConnected;
+      saveState();
+      renderEspStatus();
+    }
+
+    function renderEspStatus() {
+      const dot = document.getElementById('esp-dot');
+      const text = document.getElementById('esp-text');
+      if (appState.espConnected) {
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-green shrink-0';
+        text.textContent = 'ESP32 Conectado';
+      } else {
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-light-error shrink-0';
+        text.textContent = 'ESP32 Desconectado';
+      }
+    }
+
+    function selectLevel(level) {
+      appState.selectedLevel = level;
+      saveState();
+      const map = {
+        normal: 'ring-2 ring-emerald-green',
+        medio: 'ring-2 ring-light-tertiary',
+        dificil: 'ring-2 ring-light-error'
+      };
+      ['normal', 'medio', 'dificil'].forEach((l) => {
+        const el = document.getElementById('lvl-' + l);
+        if (!el) return;
+        el.classList.remove('ring-2', 'ring-emerald-green', 'ring-light-tertiary', 'ring-light-error');
+        if (l === level) {
+          map[l].split(' ').forEach((c) => el.classList.add(c));
+        }
+      });
+    }
+
+    function startTest() {
+      document.getElementById('prueba-setup').classList.add('hidden');
+      document.getElementById('prueba-results').classList.add('hidden');
+      document.getElementById('prueba-results').classList.remove('flex');
+      const activeEl = document.getElementById('prueba-active');
+      activeEl.classList.remove('hidden');
+      activeEl.classList.add('flex');
+
+      const labels = { normal: 'Nivel Normal', medio: 'Nivel Medio', dificil: 'Nivel Difícil' };
+      document.getElementById('active-level-badge').textContent = labels[appState.selectedLevel] || 'Nivel Normal';
+
+      timeLeft = 20;
+      stimuliCount = 0;
+      hitsCount = 0;
+      errorsCount = 0;
+      reactionTimes = [];
+      updateLiveMetrics();
+
+      clearInterval(testInterval);
+      testInterval = setInterval(() => {
+        timeLeft -= 1;
+        if (timeLeft % 2 === 0 && stimuliCount < 10) {
+          simulateStimulus();
+        }
+        updateLiveMetrics();
+        if (timeLeft <= 0) {
+          finishTest();
+        }
+      }, 1000);
+    }
+
+    function simulateStimulus() {
+      stimuliCount += 1;
+      const baseMs = appState.selectedLevel === 'dificil' ? 480 : appState.selectedLevel === 'medio' ? 560 : 620;
+      const isHit = Math.random() > 0.12;
+      if (isHit) {
+        hitsCount += 1;
+        const ms = baseMs + Math.floor(Math.random() * 140) - 50;
+        reactionTimes.push(ms);
+        document.getElementById('live-reaction-ms').textContent = ms + ' ms';
+      } else {
+        errorsCount += 1;
+      }
+    }
+
+    function registerManualTap() {
+      if (stimuliCount < 10) {
+        simulateStimulus();
+        updateLiveMetrics();
+      }
+    }
+
+    function updateLiveMetrics() {
+      document.getElementById('timer-seconds').textContent = timeLeft + ' s';
+      const ring = document.getElementById('timer-ring');
+      const circ = 389.56;
+      ring.setAttribute('stroke-dashoffset', (circ * (1 - timeLeft / 20)).toFixed(1));
+      document.getElementById('live-progress-label').textContent = stimuliCount + ' / 10';
+      document.getElementById('live-progress-bar').style.width = (stimuliCount * 10) + '%';
+      document.getElementById('live-hits').textContent = hitsCount;
+      document.getElementById('live-errors').textContent = errorsCount;
+    }
+
+    function finishTest() {
+      clearInterval(testInterval);
+      document.getElementById('prueba-active').classList.add('hidden');
+      document.getElementById('prueba-active').classList.remove('flex');
+      const resEl = document.getElementById('prueba-results');
+      resEl.classList.remove('hidden');
+      resEl.classList.add('flex');
+
+      const avg = reactionTimes.length ? Math.round(reactionTimes.reduce((a, b) => a + b, 0) / reactionTimes.length) : 600;
+      const best = reactionTimes.length ? Math.min(...reactionTimes) : 540;
+      const total = hitsCount + errorsCount;
+      const acc = total > 0 ? Math.round((hitsCount / total) * 100) : 92;
+
+      document.getElementById('res-avg-ms').textContent = avg + ' ms';
+      document.getElementById('res-best-ms').textContent = best + ' ms';
+      document.getElementById('res-hits').textContent = hitsCount;
+      document.getElementById('res-errors').textContent = errorsCount;
+
+      const levelName = appState.selectedLevel === 'dificil' ? 'Difícil' : appState.selectedLevel === 'medio' ? 'Medio' : 'Normal';
+      appState.lastReactionMs = avg;
+      appState.accuracyPct = acc;
+      appState.testsCount += 1;
+      appState.history = appState.history || [];
+      appState.history.unshift({ date: 'Reciente', level: levelName, avgMs: avg, accuracy: acc });
+      saveState();
+    }
+
+    function resetTestSetup() {
+      document.getElementById('prueba-results').classList.add('hidden');
+      document.getElementById('prueba-results').classList.remove('flex');
+      document.getElementById('prueba-setup').classList.remove('hidden');
+    }
+
+    renderEspStatus();
+    selectLevel(appState.selectedLevel || 'normal');
+  </script>
+
+
+</body></html>
